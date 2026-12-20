@@ -10,6 +10,14 @@ I like being able to trace a number on a dashboard all the way back to the event
 
 <img src="assets/work.svg" alt="Selected work" width="100%">
 
+<a href="https://github.com/singhpratham586/QuantLab"><img align="right" width="22%" src="assets/projects/quantlab.svg" alt=""></a>
+
+### [QuantLab](https://github.com/singhpratham586/QuantLab)
+
+How much of a trading strategy's result survives transaction costs? QuantLab runs reproducible backtests on synthetic or imported daily prices, with next-open execution, slippage, benchmark comparisons and portfolio risk analysis. Research runs stay in the browser.
+
+<sub>TypeScript · Next.js · Web Workers · Python (optional API)</sub> &nbsp; [Live demo ↗](https://quantlab-lovat.vercel.app/)
+
 <a href="https://github.com/singhpratham586/tradevector"><img align="right" width="22%" src="assets/projects/tradevector.svg" alt=""></a>
 
 ### [TradeVector](https://github.com/singhpratham586/tradevector)
@@ -34,13 +42,13 @@ Trace a revenue spike back to the spreadsheet rows behind it. One browser worker
 
 <sub>React · SheetJS · Pyodide · ECharts</sub> &nbsp; [Live demo ↗](https://meridian-finance-umber.vercel.app/)
 
-<a href="https://github.com/singhpratham586/upi-fraud-intelligence"><img align="right" width="22%" src="assets/projects/upi.svg" alt=""></a>
+<a href="https://github.com/singhpratham586/FraudAtlas"><img align="right" width="22%" src="assets/projects/upi.svg" alt=""></a>
 
-### [UPI Fraud Intelligence](https://github.com/singhpratham586/upi-fraud-intelligence)
+### [FraudAtlas](https://github.com/singhpratham586/FraudAtlas)
 
-Which suspicious transfers deserve a closer look? I compared Isolation Forest, statistical outlier rules and time-series checks on simulated UPI payments. The dashboard shows where the detectors disagree and how thresholds affect false alarms.
+Which suspicious transfers deserve a closer look? FraudAtlas combines IQR, Isolation Forest and time-series detection to rank synthetic UPI payments. Analysts compare model performance, investigate transaction networks and track review decisions in an audit trail.
 
-<sub>Python · scikit-learn · FastAPI · PostgreSQL · React</sub>
+<sub>Python · scikit-learn · FastAPI · Supabase PostgreSQL · React</sub> &nbsp; [Live demo ↗](https://fraudatlas.vercel.app/)
 
 <a href="https://github.com/singhpratham586/Invonest"><img align="right" width="22%" src="assets/projects/invonest.svg" alt=""></a>
 
@@ -58,6 +66,22 @@ To see how a neural network recognizes a sound, upload a WAV clip. A Python serv
 
 <sub>PyTorch · torchaudio · Modal · Next.js</sub> &nbsp; [Live demo ↗](https://audio-cnn.vercel.app/)
 
+<a href="https://github.com/singhpratham586/ZynkStack"><img align="right" width="22%" src="assets/projects/zynkstack.svg" alt=""></a>
+
+### [ZynkStack](https://github.com/singhpratham586/ZynkStack)
+
+A real-time communication app combining messaging, video calls, friend management and notifications. Socket.io handles live chat, while a Stream integration powers video calling.
+
+<sub>React · Node.js · Express · MongoDB · Socket.io · Stream</sub>
+
+<a href="https://github.com/singhpratham586/pixelforge-studio"><img align="right" width="22%" src="assets/projects/pixelforge.svg" alt=""></a>
+
+### [PixelForge Studio](https://github.com/singhpratham586/pixelforge-studio)
+
+A retro-inspired browser coding workspace with a multi-file playground, responsive previews, a Markdown editor, project exports and passwordless cloud saving.
+
+<sub>JavaScript · HTML/CSS · Monaco Editor · Supabase</sub> &nbsp; [Live demo ↗](https://pixelforge-studio-ruddy.vercel.app/)
+
 <img src="assets/tools.svg" alt="Technical skills" width="100%">
 
 <img src="assets/icons/code.svg" alt="" width="17" height="17"> &nbsp; **Languages** &nbsp; C++ · Python · TypeScript · JavaScript · SQL · Java<br>
@@ -66,7 +90,7 @@ To see how a neural network recognizes a sound, upload a WAV clip. A Python serv
 <img src="assets/icons/server.svg" alt="" width="17" height="17"> &nbsp; **Backend** &nbsp; FastAPI · NestJS · Node.js · WebSockets · BullMQ<br>
 <img src="assets/icons/window.svg" alt="" width="17" height="17"> &nbsp; **Frontend** &nbsp; React · Next.js · Vite · Tailwind CSS<br>
 <img src="assets/icons/data.svg" alt="" width="17" height="17"> &nbsp; **Data &amp; analytics** &nbsp; pandas · NumPy · SheetJS · Pyodide · Apache ECharts<br>
-<img src="assets/icons/db.svg" alt="" width="17" height="17"> &nbsp; **Databases** &nbsp; PostgreSQL · SQLite · MongoDB · Redis · Prisma<br>
+<img src="assets/icons/db.svg" alt="" width="17" height="17"> &nbsp; **Databases** &nbsp; PostgreSQL · SQLite · MongoDB · Redis · Prisma · Supabase<br>
 <img src="assets/icons/cloud.svg" alt="" width="17" height="17"> &nbsp; **Cloud &amp; DevOps** &nbsp; Docker · GitHub Actions · Railway · Vercel · Modal<br>
 <img src="assets/icons/terminal.svg" alt="" width="17" height="17"> &nbsp; **Developer tools** &nbsp; Git · CMake · pytest · Jest · Playwright · Postman
 
